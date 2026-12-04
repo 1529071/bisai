@@ -1,0 +1,5 @@
+# generated artifacts
+*.pgm
+preview*.png
+__pycache__/
+*.pyc

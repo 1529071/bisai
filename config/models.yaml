@@ -1,0 +1,9 @@
+# 6 个模型 + 输入尺寸（imgsz 可按任务覆盖）
+input_size: 640
+models:
+  best_car:    {file: best_car.pt,    size_mb: 5.9,  imgsz: 640}
+  best_person: {file: best_person.pt, size_mb: 5.9,  imgsz: 640}
+  best_trash:  {file: best_trash.pt,  size_mb: 6.0,  imgsz: 640}
+  best_flame:  {file: best_flame.pt,  size_mb: 6.0,  imgsz: 1280}
+  best_forbid: {file: best_forbid.pt, size_mb: 5.9,  imgsz: 640}
+  hl:          {file: hl.pt,          size_mb: 21.5, imgsz: 640}

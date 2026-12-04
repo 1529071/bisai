@@ -1,0 +1,8 @@
+# 识别类别 -> 业务含义
+classes:
+  car: 车辆
+  person: 人员
+  trash: 垃圾桶
+  flame: 火焰
+  forbid: 禁停标志
+  light: 红绿灯
